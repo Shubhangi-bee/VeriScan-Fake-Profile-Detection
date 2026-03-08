@@ -110,7 +110,7 @@ st.session_state["page"] = page
 
 st.sidebar.markdown("---")
 st.sidebar.markdown(
-    f'<div style="color:{NEON_GREEN};margin-top:30px;font-size:13px;text-align:center;">Made with 💚 for Hackathons</div>',
+    f'<div style="color:{NEON_GREEN};margin-top:30px;font-size:13px;text-align:center;">Made with 💚 </div>',
     unsafe_allow_html=True
 )
 
